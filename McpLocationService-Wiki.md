@@ -1,1 +1,0 @@
-[MCP Location Service Prompts ](https://github.com/mbasa/McpLocationService/wiki/MCP-Location-Services-Prompts)
