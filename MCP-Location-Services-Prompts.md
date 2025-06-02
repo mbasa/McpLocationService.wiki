@@ -9,7 +9,7 @@ get the Japanese addresses of Nihonbashi Takashimaya and Shinjuku Takashimaya th
 ### Reverse Geocode a Lat/Lng Coordinate 
 
 ```
-reverse geocode this latitude/longitude coordinates  35.689627, 139.691778 and display the full output.
+reverse geocode this latitude/longitude coordinates  35.684647517, 139.703351633 and display the full output.
 ```
 
 ### Show the Shortest Path between Two Points
