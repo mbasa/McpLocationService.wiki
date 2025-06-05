@@ -47,6 +47,9 @@ get the Japanese address of the 杉並公会堂 and geocode the address. Use the
 
 <img width="1042" alt="Screenshot 2025-06-05 at 23 17 57" src="https://github.com/user-attachments/assets/2a227c91-9d17-47f9-8122-f8817484e5e1" />
 
+
+<img width="1042" alt="Screenshot 2025-06-05 at 23 18 41" src="https://github.com/user-attachments/assets/11211f96-6d52-4e8a-ab65-ff65cba3e7d2" />
+
 ***Prompt:***
 
 ```
