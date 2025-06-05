@@ -1,6 +1,12 @@
 
+The following prompts can be used to illustrate how the `Geocoder` and `Routing` services can be called from within the Claude AI.
 
-### Geocode 2 Addresses then get Driving Distance 
+
+### Geocode Two Addresses then get the Driving Distance 
+
+<img width="1114" alt="Screenshot 2025-06-05 at 17 06 22" src="https://github.com/user-attachments/assets/3e757a52-eab1-4cc8-9f6e-28a4b7600a13" />
+
+**Prompt:**
 
 ```
 get the Japanese addresses of Nihonbashi Takashimaya and Shinjuku Takashimaya then geocode the addresses. Display the full geocoded information and get the driving distance between the two coordinates.
@@ -8,23 +14,40 @@ get the Japanese addresses of Nihonbashi Takashimaya and Shinjuku Takashimaya th
 
 ### Reverse Geocode a Lat/Lng Coordinate 
 
+<img width="1114" alt="Screenshot 2025-06-05 at 17 09 55" src="https://github.com/user-attachments/assets/c0a9e104-b170-4712-8edf-6cb90fb93914" />
+
+***Prompt:***
+
 ```
 reverse geocode this latitude/longitude coordinates  35.684647517, 139.703351633 and display the full output.
 ```
 
-### Show the Shortest Path between Two Points
+### Show the Shortest Path between Two Addresses
+
+<img width="1042" alt="Screenshot 2025-06-05 at 22 59 30" src="https://github.com/user-attachments/assets/3989db0b-b86a-4684-a075-6a30def6fb86" />
+
+***Prompt:***
 
 ```
 get the address in Japanese of 杉並区立中央図書館, then geocode that address as well as this address 杉並区清水１−３−２. Use the coordinates of those geocoded addresses and get the shortest path between those two points. Finally, create a Leaflet map with OSM background and display the shortest path and the two points.  
 ```
 
-### Show a Drive Time Polygon with different Radiuses 
+### Show a Drive Time Polygons with different Radiuses 
+
+<img width="1042" alt="Screenshot 2025-06-05 at 23 08 26" src="https://github.com/user-attachments/assets/298e39e6-c791-49d2-a4cf-b3fe99faac89" />
+
+
+***Prompt:***
 
 ```
 get the Japanese address of the 杉並公会堂 and geocode the address. Use the geocoded coordinates to create a drive time polygon with 2000, 3000, 4000 meters radius. Then, create a Leaflet map with OSM as background data and display the geocoded point as well as  the different drive time polygons.
 ```
 
-### Creating a Tour
+### Creating a Traveling Sales Person (TSP) Tour from a list of Addresses
+
+<img width="1042" alt="Screenshot 2025-06-05 at 23 17 57" src="https://github.com/user-attachments/assets/2a227c91-9d17-47f9-8122-f8817484e5e1" />
+
+***Prompt:***
 
 ```
 geocode the following addresses: 杉並区清水１−３−１４, 東京都杉並区荻窪5-20-7 吉田ビル　１Ｆ,東京都杉並区荻窪5-24-7 富士ビル　２Ｆ, 東京都杉並区高井戸東4-14-7,  東京都杉並区天沼3-10-16,  東京都杉並区上荻2-7-11. Get the geocoded coordinates and create a tour where the first address is the starting point and the other address have to be visited only once. The tour should end with the first address. Then, create a Leaflet map with OSM as background and display the different addresses as well  the tour lines. 
