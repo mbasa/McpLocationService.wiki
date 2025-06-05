@@ -32,7 +32,7 @@ reverse geocode this latitude/longitude coordinates  35.684647517, 139.70335163
 get the address in Japanese of 杉並区立中央図書館, then geocode that address as well as this address 杉並区清水１−３−２. Use the coordinates of those geocoded addresses and get the shortest path between those two points. Finally, create a Leaflet map with OSM background and display the shortest path and the two points.  
 ```
 
-### Show a Drive Time Polygons with different Radiuses 
+### Show Drive Time Polygons with different Radiuses 
 
 <img width="1042" alt="Screenshot 2025-06-05 at 23 08 26" src="https://github.com/user-attachments/assets/298e39e6-c791-49d2-a4cf-b3fe99faac89" />
 
