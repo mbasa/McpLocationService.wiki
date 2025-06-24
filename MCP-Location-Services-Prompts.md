@@ -56,3 +56,12 @@ get the Japanese address of the 杉並公会堂 and geocode the address. Use the
 geocode the following addresses: 杉並区清水１−３−１４, 東京都杉並区荻窪5-20-7 吉田ビル　１Ｆ,東京都杉並区荻窪5-24-7 富士ビル　２Ｆ, 東京都杉並区高井戸東4-14-7,  東京都杉並区天沼3-10-16,  東京都杉並区上荻2-7-11. Get the geocoded coordinates and create a tour where the first address is the starting point and the other address have to be visited only once. The tour should end with the first address. Then, create a Leaflet map with OSM as background and display the different addresses as well  the tour lines. 
 ```
 
+### Getting the 500m Mesh Census Data from a Point and a Walking Distance Radius ###
+
+<img width="1056" alt="Screenshot 2025-06-24 at 11 52 00" src="https://github.com/user-attachments/assets/506ddb09-93eb-4bb8-a309-68fe548fbf21" />
+
+***Prompt:***
+
+```
+using the address 東京都立川市曙町2-5-17 S&T ITOH BLD 4F, get the 15 minute walking distance census data and use the data to summarize and describe the area. 
+```
