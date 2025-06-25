@@ -65,3 +65,16 @@ geocode the following addresses: 杉並区清水１−３−１４, 東京都杉
 ```
 using the address 東京都立川市曙町2-5-17 S&T ITOH BLD 4F, get the 15 minute walking distance census data and use the data to summarize and describe the area. 
 ```
+
+### Creating a Site Usability Report based on the Walking/Driving Distance and the Census Data to Maximize AI's analytics. 
+
+<img width="1100" alt="Screenshot 2025-06-25 at 11 25 08" src="https://github.com/user-attachments/assets/6cb33bdc-a77f-4840-8ffa-c6254d47c8d6" />
+
+<img width="1100" alt="Screenshot 2025-06-25 at 11 23 06" src="https://github.com/user-attachments/assets/3c1216f1-15b3-4ce8-84b4-0bf4f9cd69a4" />
+
+
+***Prompt:***
+
+```
+using this address 杉並区清水１−３−１, get the census data with a 700 meter radius. Analyze  the census data to determine if the address is suitable for a small standing-only bar.
+```
