@@ -78,3 +78,14 @@ using the address 東京都立川市曙町2-5-17 S&T ITOH BLD 4F, get the 15 mi
 ```
 using this address 杉並区清水１−３−１, get the census data with a 700 meter radius. Analyze  the census data to determine if the address is suitable for a small standing-only bar.
 ```
+
+### Creating a People Flow (人流) Statistical Report based on the Walking/Driving Distance and the People Flow Data based on mobile devices to Maximize AI's analytics. 
+
+[Shinjuku-Halc.pdf](https://github.com/user-attachments/files/21340438/Shinjuku-Halc.pdf)
+
+
+***Prompt:***
+
+```
+create a report in Japanese using People Flow data in a 2km walking distance area from Shinjuku West Exit Halc
+```
