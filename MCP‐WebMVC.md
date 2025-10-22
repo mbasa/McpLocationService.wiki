@@ -65,6 +65,9 @@ brew install uv
 
 * Add the following into the LLM configuration file (for `Claude` it will be in claude_desktop_config.json file). 
 
+**NOTES:** The command parameter must be pointed to the correct path of the installed uvx program (uvx is part of the uv package which is a requirement for MCP + LLM integration ). Also, the URL args parameter must be pointed to the correct deployed URL of this application. And as of this writing, the supported `transport` by the current Spring-Boot AI version is only SSE. 
+
+
 ```json
 {
   "mcpServers": {
@@ -79,4 +82,16 @@ brew install uv
   }
 }
 ```
+
+### Testing and Debugging 
+
+The `modelcontextprotocolinspector` tool can be used to test and debug this MCP application before integrating into a LLM.
+
+```
+npx @modelcontextprotocol/inspector
+```
+
+<img width="1255" height="851" alt="Screenshot 2025-10-21 at 17 04 32" src="https://github.com/user-attachments/assets/06378150-2620-4322-9080-acb7683c91ac" />
+
+
 
