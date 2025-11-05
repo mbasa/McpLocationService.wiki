@@ -1,4 +1,4 @@
-This is a list of possible prompts that utilizes the MCP Location services that might be beneficial for local communities or community based organizations.  
+This is a list of possible prompts for the LLM that utilizes the MCP Location services which might be beneficial for local communities or community based organizations.  
 
 1. **高齢者向け配食サービス:**
 
